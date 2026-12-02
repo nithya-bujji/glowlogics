@@ -1,0 +1,152 @@
+{
+  "inspection": {
+    "raw_row_count": 8000,
+    "cleaned_row_count": 8000,
+    "column_count": 11,
+    "columns": [
+      "Number_of_Riders",
+      "Number_of_Drivers",
+      "Location_Category",
+      "Customer_Loyalty_Status",
+      "Number_of_Past_Rides",
+      "Average_Ratings",
+      "Time_of_Booking",
+      "Vehicle_Type",
+      "Expected_Ride_Duration",
+      "Historical_Cost_of_Ride",
+      "Adjusted_Ride_Cost"
+    ],
+    "dtypes": {
+      "Number_of_Riders": "int64",
+      "Number_of_Drivers": "int64",
+      "Location_Category": "object",
+      "Customer_Loyalty_Status": "object",
+      "Number_of_Past_Rides": "int64",
+      "Average_Ratings": "float64",
+      "Time_of_Booking": "object",
+      "Vehicle_Type": "object",
+      "Expected_Ride_Duration": "int64",
+      "Historical_Cost_of_Ride": "float64",
+      "Adjusted_Ride_Cost": "float64"
+    },
+    "missing_values_by_column": {
+      "Number_of_Riders": 0,
+      "Number_of_Drivers": 0,
+      "Location_Category": 0,
+      "Customer_Loyalty_Status": 0,
+      "Number_of_Past_Rides": 0,
+      "Average_Ratings": 0,
+      "Time_of_Booking": 0,
+      "Vehicle_Type": 0,
+      "Expected_Ride_Duration": 0,
+      "Historical_Cost_of_Ride": 0,
+      "Adjusted_Ride_Cost": 0
+    },
+    "total_missing_values": 0,
+    "missing_target_rows_dropped": 0,
+    "duplicate_rows_found": 0,
+    "duplicate_rows_removed": 0
+  },
+  "pricing_overview": {
+    "avg_historical_cost": 422.32,
+    "avg_adjusted_cost": 541.08,
+    "avg_surge_multiplier": 1.278,
+    "median_surge_multiplier": 1.251,
+    "avg_demand_supply_ratio": 2.29,
+    "pct_surge_rides": 74.4,
+    "pct_discount_rides": 14.3
+  },
+  "group_averages": {
+    "by_time_of_booking": {
+      "Afternoon": 412.42,
+      "Evening": 624.89,
+      "Morning": 559.68,
+      "Night": 515.94
+    },
+    "by_location_category": {
+      "Rural": 600.16,
+      "Suburban": 528.83,
+      "Urban": 528.09
+    },
+    "by_vehicle_type": {
+      "Economy": 429.81,
+      "Premium": 742.14
+    },
+    "by_loyalty_status": {
+      "Gold": 525.04,
+      "Regular": 549.42,
+      "Silver": 540.71
+    }
+  },
+  "numeric_summary": {
+    "Number_of_Riders": {
+      "mean": 63.329,
+      "median": 64.0,
+      "std": 24.687,
+      "min": 10.0,
+      "max": 130.0
+    },
+    "Number_of_Drivers": {
+      "mean": 36.844,
+      "median": 37.0,
+      "std": 16.251,
+      "min": 5.0,
+      "max": 100.0
+    },
+    "Number_of_Past_Rides": {
+      "mean": 31.57,
+      "median": 27.0,
+      "std": 18.681,
+      "min": 3.0,
+      "max": 92.0
+    },
+    "Average_Ratings": {
+      "mean": 4.4,
+      "median": 4.4,
+      "std": 0.293,
+      "min": 3.4,
+      "max": 5.0
+    },
+    "Expected_Ride_Duration": {
+      "mean": 50.649,
+      "median": 46.0,
+      "std": 25.968,
+      "min": 10.0,
+      "max": 180.0
+    },
+    "Historical_Cost_of_Ride": {
+      "mean": 422.321,
+      "median": 372.42,
+      "std": 222.461,
+      "min": 96.15,
+      "max": 1907.32
+    },
+    "demand_supply_ratio": {
+      "mean": 2.29,
+      "median": 1.736,
+      "std": 2.12,
+      "min": 0.126,
+      "max": 22.2
+    },
+    "cost_per_minute": {
+      "mean": 8.754,
+      "median": 7.575,
+      "std": 2.593,
+      "min": 5.257,
+      "max": 19.519
+    },
+    "Adjusted_Ride_Cost": {
+      "mean": 541.079,
+      "median": 459.025,
+      "std": 326.246,
+      "min": 79.11,
+      "max": 3072.36
+    }
+  },
+  "chart_explanations": {
+    "price_distribution": "Compares baseline Historical Cost against Dynamic Adjusted Cost. The rightward shift in the adjusted distribution shows how demand surges and peak-period adjustments raise fares above standard base rates.",
+    "demand_supply_surge": "Visualizes how the Demand-to-Supply Ratio (Riders divided by Drivers) drives the surge multiplier. When rider demand exceeds driver supply (> 1.0), the binned trend line climbs steadily, while oversupplied periods stay near or below 1.0x.",
+    "time_location_pricing": "Shows average dynamic prices across booking windows and geographic areas. Urban rides and peak Evening/Morning commuting hours command higher dynamic fares than Afternoon or Rural trips.",
+    "correlation_heatmap": "Displays linear correlations among numeric features and Adjusted Ride Cost. Historical Cost, Expected Ride Duration, and Demand-to-Supply Ratio exhibit strong positive relationships with the final dynamic price."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "train_samples": 6400,
+  "test_samples": 1600,
+  "random_state": 42,
+  "best_model_name": "Gradient Boosting Regressor",
+  "selection_reason": "Gradient Boosting Regressor was automatically selected as the final model because it achieved the highest test R\u00b2 score (0.9959), along with RMSE of 21.13 and MAE of 14.56 on the untouched 20% test set.",
+  "models": {
+    "Ridge Regression": {
+      "r2_score": 0.9436,
+      "rmse": 78.8181,
+      "mae": 47.1568
+    },
+    "Random Forest Regressor": {
+      "r2_score": 0.9924,
+      "rmse": 28.8732,
+      "mae": 18.4735
+    },
+    "Gradient Boosting Regressor": {
+      "r2_score": 0.9959,
+      "rmse": 21.1299,
+      "mae": 14.5552
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "Historical_Cost_of_Ride",
+      "importance": 0.7968
+    },
+    {
+      "feature": "demand_supply_ratio",
+      "importance": 0.1881
+    },
+    {
+      "feature": "Time_of_Booking_Afternoon",
+      "importance": 0.0072
+    },
+    {
+      "feature": "Time_of_Booking_Evening",
+      "importance": 0.0022
+    },
+    {
+      "feature": "Number_of_Riders",
+      "importance": 0.0015
+    },
+    {
+      "feature": "Location_Category_Urban",
+      "importance": 0.0009
+    },
+    {
+      "feature": "Vehicle_Type_Economy",
+      "importance": 0.0008
+    },
+    {
+      "feature": "Vehicle_Type_Premium",
+      "importance": 0.0006
+    },
+    {
+      "feature": "Customer_Loyalty_Status_Regular",
+      "importance": 0.0005
+    },
+    {
+      "feature": "Expected_Ride_Duration",
+      "importance": 0.0004
+    },
+    {
+      "feature": "Customer_Loyalty_Status_Gold",
+      "importance": 0.0003
+    },
+    {
+      "feature": "cost_per_minute",
+      "importance": 0.0002
+    }
+  ],
+  "metrics_explanation": {
+    "r2_score": "R\u00b2 (Coefficient of Determination) measures what proportion of price variance the model explains (closer to 1.00 is better).",
+    "rmse": "RMSE (Root Mean Squared Error) measures typical prediction error in currency units while penalizing large surge-pricing misses more heavily.",
+    "mae": "MAE (Mean Absolute Error) shows the average absolute currency error per ride, which is easy to interpret directly in business terms."
+  }
+}

@@ -1,0 +1,46 @@
+PRICEPULSE — DATASET INSTRUCTIONS
+==================================
+
+1. EXPECTED FILE LOCATION
+-------------------------
+Place the Ride-Sharing Dynamic Pricing dataset CSV file at:
+
+    PricePulse/data/dynamic_pricing.csv
+
+2. AUTOMATIC BENCHMARK DATASET GENERATION
+-----------------------------------------
+If `PricePulse/data/dynamic_pricing.csv` is NOT present when you run
+`python train_model.py`, the training pipeline will automatically and
+deterministically generate a realistic 8,000-row benchmark dataset
+(random seed = 42, file size < 1 MB) and save it to:
+
+    PricePulse/data/dynamic_pricing.csv
+
+This allows you to run, test, and deploy the project immediately without
+needing external downloads or paid APIs.
+
+3. REPLACING WITH YOUR OWN / KAGGLE DATASET
+-------------------------------------------
+If you want to use an external Ride-Sharing Dynamic Pricing CSV (for example,
+from Kaggle or a custom simulation):
+
+1. Ensure the CSV file contains these exact 11 column names:
+   - Number_of_Riders          (integer/numeric: active riders requesting rides)
+   - Number_of_Drivers         (integer/numeric: available drivers nearby)
+   - Location_Category         (categorical: Urban, Suburban, Rural)
+   - Customer_Loyalty_Status   (categorical: Regular, Silver, Gold)
+   - Number_of_Past_Rides      (integer/numeric: customer's completed past rides)
+   - Average_Ratings           (float/numeric: rating between 1.0 and 5.0)
+   - Time_of_Booking           (categorical: Morning, Afternoon, Evening, Night)
+   - Vehicle_Type              (categorical: Economy, Premium)
+   - Expected_Ride_Duration    (numeric: estimated ride duration in minutes)
+   - Historical_Cost_of_Ride   (numeric: baseline ride fare before dynamic pricing)
+   - Adjusted_Ride_Cost        (numeric: target dynamic ride price)
+
+2. Replace `PricePulse/data/dynamic_pricing.csv` with your CSV file.
+3. Re-run the training pipeline from inside `PricePulse/`:
+
+       python train_model.py
+
+4. Restart the Streamlit app (`streamlit run app.py`) to view the updated
+   EDA plots, model evaluation metrics, and predictions.
