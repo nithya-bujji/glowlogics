@@ -1,0 +1,22 @@
+SENTINELGUARD DATASET INSTRUCTIONS
+=====================================
+
+Required file:
+  creditcard.csv
+
+Where to place it:
+  Save the downloaded CSV file directly inside this folder:
+  SentinelGuard/data/creditcard.csv
+
+How to download the dataset:
+  1. Visit the Kaggle Credit Card Fraud Detection dataset page:
+     https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+  2. Sign in to a free Kaggle account (or create one if needed).
+  3. Click "Download" to download archive.zip.
+  4. Extract archive.zip and copy creditcard.csv into this data/ folder.
+
+Expected columns (31 total):
+  - Time: Seconds elapsed between each transaction and the first transaction
+  - V1 to V28: Anonymized PCA-transformed numerical features
+  - Amount: Transaction amount
+  - Class: Target label (0 = Legitimate, 1 = Fraudulent)

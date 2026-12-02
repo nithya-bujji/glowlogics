@@ -1,0 +1,158 @@
+{
+  "selected_model": "Random Forest",
+  "selection_reason": "Random Forest was selected as the final model based on untouched test-set performance: it achieved an F1-score of 0.8256 (vs 0.1059 for Logistic Regression), Precision of 0.9221 (vs 0.0564), Recall of 0.7474 (vs 0.8737), and ROC-AUC of 0.9490 (vs 0.9657). In fraud detection, F1-score and ROC-AUC balance catching actual fraudulent transactions (Recall) against minimizing false alarms on legitimate customers (Precision).",
+  "why_accuracy_is_not_enough": "Credit card fraud is extremely rare (under 0.2% of transactions in this dataset). A naive classifier that predicts every transaction as legitimate (Class 0) would achieve over 99.8% accuracy while missing 100% of actual fraud. Therefore, fraud detection relies on Recall (how many real frauds are caught), Precision (how reliable fraud alerts are), F1-score (harmonic balance of Precision and Recall), and ROC-AUC (ranking quality across thresholds).",
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.975311,
+      "precision": 0.056386,
+      "recall": 0.873684,
+      "f1_score": 0.105935,
+      "roc_auc": 0.965655,
+      "confusion_matrix": {
+        "matrix": [
+          [
+            55262,
+            1389
+          ],
+          [
+            12,
+            83
+          ]
+        ],
+        "tn": 55262,
+        "fp": 1389,
+        "fn": 12,
+        "tp": 83
+      }
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.999471,
+      "precision": 0.922078,
+      "recall": 0.747368,
+      "f1_score": 0.825581,
+      "roc_auc": 0.949027,
+      "confusion_matrix": {
+        "matrix": [
+          [
+            56645,
+            6
+          ],
+          [
+            24,
+            71
+          ]
+        ],
+        "tn": 56645,
+        "fp": 6,
+        "fn": 24,
+        "tp": 71
+      }
+    }
+  ],
+  "feature_importances": {
+    "logistic_regression_top": [
+      {
+        "feature": "Amount",
+        "importance": 1.621455
+      },
+      {
+        "feature": "V14",
+        "importance": 1.497686
+      },
+      {
+        "feature": "V1",
+        "importance": 1.393505
+      },
+      {
+        "feature": "V12",
+        "importance": 1.254749
+      },
+      {
+        "feature": "V10",
+        "importance": 1.218284
+      },
+      {
+        "feature": "V4",
+        "importance": 1.207536
+      },
+      {
+        "feature": "V5",
+        "importance": 0.891382
+      },
+      {
+        "feature": "V17",
+        "importance": 0.861413
+      },
+      {
+        "feature": "V22",
+        "importance": 0.66344
+      },
+      {
+        "feature": "V20",
+        "importance": 0.650852
+      },
+      {
+        "feature": "V8",
+        "importance": 0.598293
+      },
+      {
+        "feature": "V9",
+        "importance": 0.583056
+      }
+    ],
+    "random_forest_top": [
+      {
+        "feature": "V14",
+        "importance": 0.187065
+      },
+      {
+        "feature": "V10",
+        "importance": 0.11539
+      },
+      {
+        "feature": "V12",
+        "importance": 0.107397
+      },
+      {
+        "feature": "V17",
+        "importance": 0.096026
+      },
+      {
+        "feature": "V4",
+        "importance": 0.093356
+      },
+      {
+        "feature": "V3",
+        "importance": 0.069267
+      },
+      {
+        "feature": "V11",
+        "importance": 0.050969
+      },
+      {
+        "feature": "V16",
+        "importance": 0.045536
+      },
+      {
+        "feature": "V2",
+        "importance": 0.037308
+      },
+      {
+        "feature": "V9",
+        "importance": 0.024751
+      },
+      {
+        "feature": "V7",
+        "importance": 0.016005
+      },
+      {
+        "feature": "V21",
+        "importance": 0.015963
+      }
+    ]
+  },
+  "trained_at_utc": "2026-12-02T10:27:12.422730+00:00"
+}

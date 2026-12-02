@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large datasets (GitHub 100MB limit)
+*.csv
+*.zip
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
