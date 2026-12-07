@@ -1,10 +1,10 @@
-# Glowlogics Internship Projects
+﻿# Glowlogics AI/ML Internship Portfolio
 
-A collection of machine learning and data science projects completed during the Glowlogics program.
+Complete end-to-end machine learning, deep learning, and natural language processing projects built and verified during the Glowlogics internship curriculum.
 
 ## Projects
 
-1. [SentinelGuard](./SentinelGuard) — Explainable Credit Card Fraud Detection system built with Random Forest and Streamlit.
-2. [PricePulse](./PricePulse) — Dynamic Pricing & Revenue Optimization Engine built with Gradient Boosting and Streamlit.
-3. [RadiaSense](./RadiaSense) — Explainable Diagnostic Imaging Assistant for X-Ray & MRI built with PyTorch ResNet, Grad-CAM, and Streamlit.
-4. **Topic 4** — *Coming soon*
+1. **[SentinelGuard](./SentinelGuard)** — Explainable Credit Card Fraud Detection (`Random Forest` + SHAP Explainability + Streamlit)
+2. **[PricePulse](./PricePulse)** — Dynamic Pricing & Revenue Optimization Engine (`Gradient Boosting` + Elasticity Modeling + Streamlit)
+3. **[RadiaSense](./RadiaSense)** — Explainable Diagnostic Imaging Assistant (`PyTorch ResNet18` Transfer Learning + Grad-CAM + Clinical Reporting + Streamlit)
+4. **[ClauseLens](./ClauseLens)** — Explainable Legal & Contract Intelligence Assistant (`Multi-Task Calibrated TF-IDF NLP` + Token-Level N-Gram Attribution + Redline Playbook + Semantic Search + Streamlit)

@@ -1,0 +1,18 @@
+{
+  "total_clauses": 1260,
+  "unique_contracts": 85,
+  "avg_clause_words": 34.76,
+  "category_counts": {
+    "Payment & SLA Penalties": 210,
+    "Governing Law & Arbitration": 210,
+    "Intellectual Property & Licensing": 210,
+    "Indemnification & Liability": 210,
+    "Confidentiality & NDA": 210,
+    "Termination & Renewal": 210
+  },
+  "risk_counts": {
+    "Medium Risk": 420,
+    "High Risk": 420,
+    "Low Risk": 420
+  }
+}
