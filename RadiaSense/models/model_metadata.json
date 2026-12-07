@@ -1,0 +1,19 @@
+{
+  "architecture": "resnet18",
+  "used_pretrained_weights": false,
+  "dataset_source": "Automated Synthetic Medical Scan Dataset (Chest X-Ray & Brain MRI)",
+  "train_samples": 224,
+  "val_samples": 48,
+  "test_samples": 48,
+  "num_epochs": 10,
+  "best_epoch": 10,
+  "best_val_accuracy": 1.0,
+  "best_val_loss": 0.0046,
+  "total_parameters": 11308354,
+  "trainable_parameters": 11308354,
+  "num_classes": 2,
+  "class_names": [
+    "Normal",
+    "Abnormal / Pathology Detected"
+  ]
+}

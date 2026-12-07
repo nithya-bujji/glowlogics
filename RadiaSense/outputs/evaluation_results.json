@@ -1,0 +1,100 @@
+{
+  "architecture": "resnet18",
+  "used_pretrained_weights": false,
+  "dataset_source": "Automated Synthetic Medical Scan Dataset (Chest X-Ray & Brain MRI)",
+  "train_samples": 224,
+  "val_samples": 48,
+  "test_samples": 48,
+  "best_epoch": 10,
+  "best_val_accuracy": 1.0,
+  "test_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        24,
+        0
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "support": {
+      "Normal": 24,
+      "Abnormal": 24,
+      "Total": 48
+    }
+  },
+  "per_modality_metrics": {
+    "Chest X-Ray": {
+      "count": 24,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    },
+    "Brain MRI": {
+      "count": 24,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    }
+  },
+  "training_history": {
+    "train_loss": [
+      0.7044,
+      0.421,
+      0.1724,
+      0.1402,
+      0.0834,
+      0.0301,
+      0.0117,
+      0.0093,
+      0.0103,
+      0.0151
+    ],
+    "val_loss": [
+      0.6523,
+      0.5455,
+      2.7892,
+      2.2344,
+      0.5999,
+      0.0129,
+      0.0142,
+      0.0097,
+      0.007,
+      0.0046
+    ],
+    "train_acc": [
+      0.5402,
+      0.808,
+      0.933,
+      0.9509,
+      0.9732,
+      0.9955,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "val_acc": [
+      0.5208,
+      0.75,
+      0.75,
+      0.75,
+      0.6875,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

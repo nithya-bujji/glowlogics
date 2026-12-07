@@ -1,0 +1,32 @@
+{
+  "dataset_source": "Automated Synthetic Medical Scan Dataset (Chest X-Ray & Brain MRI)",
+  "total_images": 320,
+  "image_size": [
+    224,
+    224
+  ],
+  "class_counts": {
+    "Normal": 160,
+    "Abnormal": 160
+  },
+  "modality_breakdown": {
+    "Chest X-Ray": {
+      "Normal": 80,
+      "Abnormal": 80
+    },
+    "Brain MRI": {
+      "Normal": 80,
+      "Abnormal": 80
+    }
+  },
+  "splits": {
+    "train": 224,
+    "val": 48,
+    "test": 48,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    }
+  }
+}

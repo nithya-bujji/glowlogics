@@ -1,0 +1,58 @@
+RADIASENSE — DATASET INSTRUCTIONS
+===================================
+
+1. ZERO-DOWNLOAD AUTOMATED SYNTHETIC DATASET
+--------------------------------------------
+By default, RadiaSense runs immediately with zero external downloads.
+When you run `python train_model.py` (or if `data/custom_dataset/` is not
+present), RadiaSense deterministically generates a synthetic medical imaging
+dataset (random seed = 42) inside:
+
+    RadiaSense/data/synthetic_scans/
+        ├── Normal/
+        │   ├── chest_xray_normal_000.png
+        │   ├── brain_mri_normal_000.png
+        │   └── ...
+        └── Abnormal/
+            ├── chest_xray_abnormal_000.png
+            ├── brain_mri_abnormal_000.png
+            └── ...
+
+Each synthetic scan contains distinct anatomical structures (thoracic ribcage,
+lung fields, mediastinum, and diaphragm for Chest X-Rays; cranial vault,
+cerebral hemispheres, gyral texture, and lateral ventricles for Brain MRIs).
+Abnormal scans embed localized pulmonary opacities or intracranial lesions
+so the ResNet CNN and Grad-CAM learn genuine spatial localization features.
+
+2. PLUGGING IN REAL KAGGLE DATASETS
+-----------------------------------
+You can replace the synthetic scans with real public datasets from Kaggle:
+
+Option A — Chest X-Ray Images (Pneumonia):
+  URL: https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+  1. Download and extract the dataset.
+  2. Organize images into two class folders under `RadiaSense/data/custom_dataset/`:
+       RadiaSense/data/custom_dataset/Normal/     <- copy NORMAL images here
+       RadiaSense/data/custom_dataset/Abnormal/   <- copy PNEUMONIA images here
+
+Option B — Brain Tumor MRI Dataset:
+  URL: https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
+  1. Download and extract the dataset.
+  2. Organize images into two class folders under `RadiaSense/data/custom_dataset/`:
+       RadiaSense/data/custom_dataset/Normal/     <- copy `notumor` images here
+       RadiaSense/data/custom_dataset/Abnormal/   <- copy `glioma`, `meningioma`, `pituitary` images here
+
+Note: `data_loader.py` also supports standard `ImageFolder` folder names such as
+`NORMAL` / `PNEUMONIA`, `no` / `yes`, `notumor` / `tumor` if placed directly
+inside `RadiaSense/data/custom_dataset/`.
+
+3. RETRAINING AFTER ADDING REAL DATA
+------------------------------------
+Once your custom images are placed inside `RadiaSense/data/custom_dataset/`,
+run from inside `RadiaSense/`:
+
+    python train_model.py
+
+Then restart the Streamlit dashboard:
+
+    streamlit run app.py
